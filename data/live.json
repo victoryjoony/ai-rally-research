@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-28T03:46:31.198Z",
+  "checkedAt": "2026-11-29T02:53:50.354Z",
   "scheduleKST": "매일 오전 7:00 (GitHub 실행 지연 가능)",
   "source": "Yahoo Finance 공개 API · 비공식, 서비스 보장 없음",
   "stocks": {
     "NVDA": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 150.49,
@@ -16,7 +16,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -38,7 +38,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/NVDA/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -56,7 +56,7 @@
       }
     },
     "AVGO": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 312.34,
@@ -67,7 +67,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/AVGO/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -89,7 +89,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/AVGO/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -107,7 +107,7 @@
       }
     },
     "META": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 628.96,
@@ -118,7 +118,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/META/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -140,7 +140,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/META/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -160,7 +160,7 @@
       }
     },
     "AMZN": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 254.12,
@@ -171,7 +171,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/AMZN/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -193,7 +193,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/AMZN/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -212,7 +212,7 @@
       }
     },
     "COHR": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 223.79,
@@ -223,7 +223,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/COHR/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -245,7 +245,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/COHR/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -265,7 +265,7 @@
       }
     },
     "VRT": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 178.71,
@@ -276,7 +276,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/VRT/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -298,7 +298,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/VRT/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -317,7 +317,7 @@
       }
     },
     "GOOGL": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 274.96,
@@ -328,7 +328,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -350,7 +350,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -370,7 +370,7 @@
       }
     },
     "MSFT": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 492.85,
@@ -381,7 +381,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/MSFT/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -403,7 +403,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/MSFT/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -421,7 +421,7 @@
       }
     },
     "LRCX": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 192.69,
@@ -432,7 +432,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/LRCX/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -454,7 +454,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/LRCX/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -472,7 +472,7 @@
       }
     },
     "ETN": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 325.92,
@@ -483,7 +483,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ETN/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -498,14 +498,14 @@
         "fcfProxy": 1034000000,
         "ttmEPS": 10.01,
         "epsMethod": "공급자 TTM 희석 EPS",
-        "ttmRevenue": 31984000000,
-        "ttmOperatingMargin": 0.17318034017008505,
+        "ttmRevenue": null,
+        "ttmOperatingMargin": null,
         "shares": 388500000,
         "source": "Yahoo Finance 공개 재무 시계열",
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/ETN/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -524,7 +524,7 @@
       }
     },
     "MU": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 646.95,
@@ -535,7 +535,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/MU/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -557,7 +557,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/MU/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -575,7 +575,7 @@
       }
     },
     "LITE": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 514.63,
@@ -586,7 +586,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/LITE/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -608,7 +608,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/LITE/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -628,7 +628,7 @@
       }
     },
     "SYM": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 38.7,
@@ -639,7 +639,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/SYM/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -661,7 +661,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/SYM/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -681,7 +681,7 @@
       }
     },
     "TER": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 222.96,
@@ -692,7 +692,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/TER/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -714,7 +714,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/TER/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -733,7 +733,7 @@
       }
     },
     "TSLA": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 400,
@@ -744,7 +744,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/TSLA/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -766,7 +766,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/TSLA/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -785,7 +785,7 @@
       }
     },
     "DLR": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 167.16,
@@ -796,7 +796,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/DLR/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -818,7 +818,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/DLR/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -838,7 +838,7 @@
       }
     },
     "EQIX": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 984.87,
@@ -849,7 +849,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/EQIX/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -871,7 +871,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/EQIX/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -891,7 +891,7 @@
       }
     },
     "CRWV": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 44.15,
@@ -902,7 +902,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CRWV/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -924,7 +924,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/CRWV/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -945,7 +945,7 @@
       }
     },
     "FLNC": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 5.19,
@@ -956,7 +956,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/FLNC/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -978,7 +978,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/FLNC/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -1000,7 +1000,7 @@
       }
     },
     "INTC": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 57.4,
@@ -1011,7 +1011,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/INTC/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -1033,7 +1033,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/INTC/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -1053,7 +1053,7 @@
       }
     },
     "CRM": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 198.21,
@@ -1064,7 +1064,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CRM/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -1086,7 +1086,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/CRM/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -1104,7 +1104,7 @@
       }
     },
     "CRWD": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 217.2,
@@ -1115,7 +1115,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CRWD/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -1137,7 +1137,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/CRWD/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -1156,7 +1156,7 @@
       }
     },
     "CDNS": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 303.91,
@@ -1167,7 +1167,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CDNS/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -1189,7 +1189,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/CDNS/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -1208,7 +1208,7 @@
       }
     },
     "TSM": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -1221,7 +1221,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/TSM/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -1249,7 +1249,7 @@
       }
     },
     "GEV": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 735.31,
@@ -1260,7 +1260,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/GEV/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -1282,7 +1282,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/GEV/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -1300,7 +1300,7 @@
       }
     },
     "PWR": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 580.6,
@@ -1311,7 +1311,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/PWR/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -1333,7 +1333,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/PWR/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
@@ -1352,7 +1352,7 @@
       }
     },
     "ORCL": {
-      "checkedAt": "2026-11-28T03:46:31.198Z",
+      "checkedAt": "2026-11-29T02:53:50.354Z",
       "errors": [],
       "quote": {
         "close": 107.13,
@@ -1363,7 +1363,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ORCL/history/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z",
+        "fetchedAt": "2026-11-29T02:53:50.354Z",
         "status": "ok"
       },
       "financials": {
@@ -1385,7 +1385,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/ORCL/financials/",
-        "fetchedAt": "2026-11-28T03:46:31.198Z"
+        "fetchedAt": "2026-11-29T02:53:50.354Z"
       },
       "impact": {
         "review": true,
