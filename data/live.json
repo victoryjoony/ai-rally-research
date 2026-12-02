@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-01T10:29:26.400Z",
+  "checkedAt": "2026-12-02T17:18:38.036Z",
   "scheduleKST": "매일 오전 7:00 (GitHub 실행 지연 가능)",
   "source": "Yahoo Finance 공개 API · 비공식, 서비스 보장 없음",
   "stocks": {
     "NVDA": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 152.55,
-        "date": "2026-11-30",
+        "close": 156.67,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 150.49000549316406,
-        "changePct": 1.3688600461160272,
+        "previousClose": 152.5500030517578,
+        "changePct": 2.7007505963730694,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-07-31",
         "revenue": 96221000000,
-        "quarterEPS": 2.46,
+        "quarterEPS": null,
         "revenueYoY": 1.0585114348672526,
         "operatingMargin": 0.6623710000935347,
         "marginChangePP": 5.3937651784697005,
         "operatingCashFlow": 24077000000,
         "capex": 2677000000,
         "fcfProxy": 21400000000,
-        "ttmEPS": 7.91,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 302969000000,
         "ttmOperatingMargin": 0.6521426284537362,
         "shares": 24147000000,
@@ -38,7 +38,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/NVDA/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -56,32 +56,32 @@
       }
     },
     "AVGO": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 324.3,
-        "date": "2026-11-30",
+        "close": 341.86,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 312.3399963378906,
-        "changePct": 3.829157839311681,
+        "previousClose": 324.29998779296875,
+        "changePct": 5.414738889784965,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/AVGO/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-07-31",
         "revenue": 29591000000,
-        "quarterEPS": 2.68,
+        "quarterEPS": null,
         "revenueYoY": 0.8550025075225678,
         "operatingMargin": 0.5426649994930891,
         "marginChangePP": 16.189769758737192,
         "operatingCashFlow": 14197000000,
         "capex": 532000000,
         "fcfProxy": 13665000000,
-        "ttmEPS": 7.84,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 89104000000,
         "ttmOperatingMargin": 0.48524196444604056,
         "shares": 4774000000,
@@ -89,7 +89,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/AVGO/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -107,32 +107,32 @@
       }
     },
     "META": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 633.47,
-        "date": "2026-11-30",
+        "close": 647.97,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 628.9600219726562,
-        "changePct": 0.7170485520405334,
+        "previousClose": 633.469970703125,
+        "changePct": 2.2889798523370697,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/META/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 64601000000,
-        "quarterEPS": 3.83,
+        "quarterEPS": null,
         "revenueYoY": 0.2607041099098395,
         "operatingMargin": 0.2010495193572855,
         "marginChangePP": -19.96959628643296,
         "operatingCashFlow": 32785000000,
         "capex": 33942000000,
         "fcfProxy": -1157000000,
-        "ttmEPS": 29.31,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 241606000000,
         "ttmOperatingMargin": 0.3285514432588595,
         "shares": 2556833034,
@@ -140,7 +140,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/META/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -160,32 +160,32 @@
       }
     },
     "AMZN": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 258.74,
-        "date": "2026-11-30",
+        "close": 262.48,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 254.1199951171875,
-        "changePct": 1.8180368353371668,
+        "previousClose": 258.739990234375,
+        "changePct": 1.4454745664036261,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/AMZN/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 201944000000,
-        "quarterEPS": 1.89,
+        "quarterEPS": null,
         "revenueYoY": 0.1208587492853932,
         "operatingMargin": 0.1390286416036129,
         "marginChangePP": 4.233054148650062,
         "operatingCashFlow": 42422000000,
         "capex": 77259000000,
         "fcfProxy": -34837000000,
-        "ttmEPS": 12.37,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": null,
         "ttmOperatingMargin": null,
         "shares": 10811000000,
@@ -193,7 +193,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/AMZN/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -212,32 +212,32 @@
       }
     },
     "COHR": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 242.64,
-        "date": "2026-11-30",
+        "close": 265.86,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 223.7899932861328,
-        "changePct": 8.423078184472011,
+        "previousClose": 242.63999938964844,
+        "changePct": 9.56972717619644,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/COHR/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 2370324000,
-        "quarterEPS": 1.9,
+        "quarterEPS": null,
         "revenueYoY": 0.4988977967317112,
         "operatingMargin": 0.16303509562405816,
         "marginChangePP": 5.411806250484188,
         "operatingCashFlow": -92681000,
         "capex": 775547000,
         "fcfProxy": -868228000,
-        "ttmEPS": 4.83,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 7907127000,
         "ttmOperatingMargin": 0.14110422154595467,
         "shares": 196931188,
@@ -245,7 +245,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/COHR/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -265,32 +265,32 @@
       }
     },
     "VRT": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 187.74,
-        "date": "2026-11-30",
+        "close": 202.65,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 178.7100067138672,
-        "changePct": 5.052878093029678,
+        "previousClose": 187.74000549316406,
+        "changePct": 7.941828042538979,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/VRT/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 4312800000,
-        "quarterEPS": 1.95,
+        "quarterEPS": null,
         "revenueYoY": 0.6117796546827117,
         "operatingMargin": 0.2298043034687442,
         "marginChangePP": 2.489362255088787,
         "operatingCashFlow": 794000000,
         "capex": 141800000,
         "fcfProxy": 652200000,
-        "ttmEPS": 5.35,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 13116600000,
         "ttmOperatingMargin": 0.20352072945732888,
         "shares": 385027873,
@@ -298,7 +298,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/VRT/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -317,32 +317,32 @@
       }
     },
     "GOOGL": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 295.16,
-        "date": "2026-11-30",
+        "close": 299.98,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 274.9599914550781,
-        "changePct": 7.346527798511171,
+        "previousClose": 295.1600036621094,
+        "changePct": 1.6330150645127883,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 127577000000,
-        "quarterEPS": 2.12,
+        "quarterEPS": null,
         "revenueYoY": 0.246526488577961,
         "operatingMargin": 0.3180510593602295,
         "marginChangePP": 1.292921776407524,
         "operatingCashFlow": 42290000000,
         "capex": 51355000000,
         "fcfProxy": -9065000000,
-        "ttmEPS": 19.15,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 471098000000,
         "ttmOperatingMargin": 0.33321304696687315,
         "shares": 12294000000,
@@ -350,7 +350,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -370,32 +370,32 @@
       }
     },
     "MSFT": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 487.2,
-        "date": "2026-11-30",
+        "close": 475.46,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 492.8500061035156,
-        "changePct": -1.1463921733821936,
+        "previousClose": 487.20001220703125,
+        "changePct": -2.4096922121923714,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/MSFT/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 92279000000,
-        "quarterEPS": 4.92,
+        "quarterEPS": null,
         "revenueYoY": 0.18804475171552526,
         "operatingMargin": 0.4975671604590427,
         "marginChangePP": 0.8838773503472563,
         "operatingCashFlow": 58000000000,
         "capex": 39367000000,
         "fcfProxy": 18633000000,
-        "ttmEPS": 19.15,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 346445000000,
         "ttmOperatingMargin": 0.4710444659325434,
         "shares": 7427000000,
@@ -403,7 +403,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/MSFT/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -421,32 +421,32 @@
       }
     },
     "LRCX": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 198.08,
-        "date": "2026-11-30",
+        "close": 207.14,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 192.69000244140625,
-        "changePct": 2.7972387364972207,
+        "previousClose": 198.0800018310547,
+        "changePct": 4.573908256685666,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/LRCX/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 8219418000,
-        "quarterEPS": 2.19,
+        "quarterEPS": null,
         "revenueYoY": 0.5437924349941297,
         "operatingMargin": 0.3995084566814828,
         "marginChangePP": 5.59643982896913,
         "operatingCashFlow": 3497652000,
         "capex": 257697000,
         "fcfProxy": 3239955000,
-        "ttmEPS": 6.71,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 26127935000,
         "ttmOperatingMargin": 0.36950620093015385,
         "shares": 1251424362,
@@ -454,7 +454,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/LRCX/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -472,32 +472,32 @@
       }
     },
     "ETN": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 330.46,
-        "date": "2026-11-30",
+        "close": 351.36,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 325.9200134277344,
-        "changePct": 1.3929730732385348,
+        "previousClose": 330.4599914550781,
+        "changePct": 6.3245156560277405,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ETN/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 8947000000,
-        "quarterEPS": 2.77,
+        "quarterEPS": null,
         "revenueYoY": 0.2803377218088152,
         "operatingMargin": 0.1776014306471443,
         "marginChangePP": -1.8019634035168237,
         "operatingCashFlow": 1309000000,
         "capex": 275000000,
         "fcfProxy": 1034000000,
-        "ttmEPS": 10.01,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": null,
         "ttmOperatingMargin": null,
         "shares": 388500000,
@@ -505,7 +505,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/ETN/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -524,32 +524,32 @@
       }
     },
     "MU": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 690.46,
-        "date": "2026-11-30",
+        "close": 731.58,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 646.9500122070312,
-        "changePct": 6.7254052005027765,
+        "previousClose": 690.4600219726562,
+        "changePct": 5.955449093157772,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/MU/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-08-31",
         "revenue": 54229000000,
-        "quarterEPS": 32.87,
+        "quarterEPS": null,
         "revenueYoY": 3.7926646045072916,
         "operatingMargin": 0.8067823489276955,
         "marginChangePP": 48.04014386316283,
         "operatingCashFlow": 43973000000,
         "capex": 11110000000,
         "fcfProxy": 32863000000,
-        "ttmEPS": 74.33,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 133188000000,
         "ttmOperatingMargin": 0.7458629906598192,
         "shares": 1131000000,
@@ -557,7 +557,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/MU/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -575,32 +575,32 @@
       }
     },
     "LITE": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 550.74,
-        "date": "2026-11-30",
+        "close": 580.35,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 514.6300048828125,
-        "changePct": 7.016688690700268,
+        "previousClose": 550.739990234375,
+        "changePct": 5.376400093801359,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/LITE/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 1262600000,
-        "quarterEPS": 3.54,
+        "quarterEPS": null,
         "revenueYoY": 1.3653053578119145,
         "operatingMargin": 0.279502613654364,
         "marginChangePP": 25.1402201514986,
         "operatingCashFlow": 267700000,
         "capex": 229800000,
         "fcfProxy": 37900000,
-        "ttmEPS": -89.47,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 3742800000,
         "ttmOperatingMargin": 0.23354173346157955,
         "shares": 90582856,
@@ -608,7 +608,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/LITE/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -618,7 +618,6 @@
         "reasons": [
           "모형 검토 이후 분기 실적: 재검토 표시 유지",
           "매출 20% 이상 성장: 성장 가설 지지 신호",
-          "TTM 적자·무이익: 실적 PER 산정 불가",
           "SEC 조회 불가: 공시 최신성 미확인"
         ]
       },
@@ -628,32 +627,32 @@
       }
     },
     "SYM": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 39.99,
-        "date": "2026-11-30",
+        "close": 41.46,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 38.70000076293945,
-        "changePct": 3.3333356333230313,
+        "previousClose": 39.9900016784668,
+        "changePct": 3.675912338851939,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/SYM/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-06-30",
         "revenue": 720838000,
-        "quarterEPS": 0.09,
+        "quarterEPS": null,
         "revenueYoY": 0.2173829335558104,
         "operatingMargin": 0.045634386644433284,
         "marginChangePP": 6.158382941035444,
         "operatingCashFlow": -147297000,
         "capex": 17333000,
         "fcfProxy": -164630000,
-        "ttmEPS": 0.04,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 2645760000,
         "ttmOperatingMargin": 0.012452376632801162,
         "shares": 128931651,
@@ -661,7 +660,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/SYM/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -681,32 +680,32 @@
       }
     },
     "TER": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 236.6,
-        "date": "2026-11-30",
+        "close": 248.67,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 222.9600067138672,
-        "changePct": 6.1176888136504015,
+        "previousClose": 236.60000610351562,
+        "changePct": 5.101433539333433,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/TER/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-06-30",
         "revenue": 1328990000,
-        "quarterEPS": 2.38,
+        "quarterEPS": null,
         "revenueYoY": 1.0389630513794939,
         "operatingMargin": 0.33171205200942067,
         "marginChangePP": 18.885315575798042,
         "operatingCashFlow": 469138000,
         "capex": 90706000,
         "fcfProxy": 378432000,
-        "ttmEPS": 7.28,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 4464031000,
         "ttmOperatingMargin": 0.3085641654370232,
         "shares": 156378000,
@@ -714,7 +713,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/TER/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -733,32 +732,32 @@
       }
     },
     "TSLA": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 413.73,
-        "date": "2026-11-30",
+        "close": 424.46,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 400,
-        "changePct": 3.4325027465820224,
+        "previousClose": 413.7300109863281,
+        "changePct": 2.59347404921626,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/TSLA/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 28046000000,
-        "quarterEPS": 0.22,
+        "quarterEPS": null,
         "revenueYoY": -0.0017440825769710067,
         "operatingMargin": 0.02560079868786993,
         "marginChangePP": -4.067433923702774,
         "operatingCashFlow": 6263000000,
         "capex": 4732000000,
         "fcfProxy": 1531000000,
-        "ttmEPS": 0.91,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 103570000000,
         "ttmOperatingMargin": 0.03502944868205079,
         "shares": 3952648559,
@@ -766,7 +765,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/TSLA/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -785,32 +784,32 @@
       }
     },
     "DLR": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 164.08,
-        "date": "2026-11-30",
+        "close": 169.93,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 167.16000366210938,
-        "changePct": -1.8425471186758746,
+        "previousClose": 164.0800018310547,
+        "changePct": 3.565328363873377,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/DLR/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 1902418000,
-        "quarterEPS": 0.48,
+        "quarterEPS": null,
         "revenueYoY": 0.2061735925043462,
         "operatingMargin": 0.18013338814077665,
         "marginChangePP": 3.7491269089323294,
         "operatingCashFlow": 382259000,
         "capex": null,
         "fcfProxy": null,
-        "ttmEPS": 2.37,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": null,
         "ttmOperatingMargin": null,
         "shares": 374888000,
@@ -818,7 +817,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/DLR/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -838,32 +837,32 @@
       }
     },
     "EQIX": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 983.3,
-        "date": "2026-11-30",
+        "close": 1009.92,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 984.8699951171875,
-        "changePct": -0.15941264654244502,
+        "previousClose": 983.2999877929688,
+        "changePct": 2.707209950946554,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/EQIX/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 2571000000,
-        "quarterEPS": 4.93,
+        "quarterEPS": null,
         "revenueYoY": 0.11010362694300513,
         "operatingMargin": 0.2458187475690393,
         "marginChangePP": 3.6405966912735317,
         "operatingCashFlow": 1243000000,
         "capex": 1558000000,
         "fcfProxy": -315000000,
-        "ttmEPS": 16.65,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 10060000000,
         "ttmOperatingMargin": 0.23916500994035786,
         "shares": 98988000,
@@ -871,7 +870,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/EQIX/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -891,32 +890,32 @@
       }
     },
     "CRWV": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 47.96,
-        "date": "2026-11-30",
+        "close": 51.03,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 44.150001525878906,
-        "changePct": 8.62966574612798,
+        "previousClose": 47.959999084472656,
+        "changePct": 6.401167125581009,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CRWV/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 3661000000,
-        "quarterEPS": -1.27,
+        "quarterEPS": null,
         "revenueYoY": 1.6820512820512818,
         "operatingMargin": 0.056541928434853866,
         "marginChangePP": 1.8446690339615768,
         "operatingCashFlow": 1975000000,
         "capex": 9441000000,
         "fcfProxy": -7466000000,
-        "ttmEPS": -4.74,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 9885904000,
         "ttmOperatingMargin": -0.007646139392007044,
         "shares": 554000000,
@@ -924,7 +923,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/CRWV/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -934,7 +933,6 @@
         "reasons": [
           "모형 검토 이후 분기 실적: 재검토 표시 유지",
           "매출 20% 이상 성장: 성장 가설 지지 신호",
-          "TTM 적자·무이익: 실적 PER 산정 불가",
           "분기 OCF−설비투자 음수: 현금 회수 확인",
           "SEC 조회 불가: 공시 최신성 미확인"
         ]
@@ -945,32 +943,32 @@
       }
     },
     "FLNC": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 5.27,
-        "date": "2026-11-30",
+        "close": 5.84,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 5.190000057220459,
-        "changePct": 1.541424331869834,
+        "previousClose": 5.269999980926514,
+        "changePct": 10.815942575414695,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/FLNC/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-06-30",
         "revenue": 649848000,
-        "quarterEPS": -0.24,
+        "quarterEPS": null,
         "revenueYoY": 0.07852681927794825,
         "operatingMargin": -0.08851300611835383,
         "marginChangePP": -9.520973476226214,
         "operatingCashFlow": -18629000,
         "capex": 5228000,
         "fcfProxy": -23857000,
-        "ttmEPS": -0.6,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 2631864000,
         "ttmOperatingMargin": -0.04233615414778271,
         "shares": 143136891,
@@ -978,7 +976,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/FLNC/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -987,7 +985,6 @@
         "label": "시나리오 재검토",
         "reasons": [
           "영업이익률 전년 대비 3%p 이상 하락",
-          "TTM 적자·무이익: 실적 PER 산정 불가",
           "분기 OCF−설비투자 음수: 현금 회수 확인",
           "9/16 매출·조정 EBITDA 가이던스 재하향: 생산·현금 회수 검증 전 경고 유지",
           "최근 재무 기간 150일 경과: 공급자 반영 지연 확인",
@@ -1000,32 +997,32 @@
       }
     },
     "INTC": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 59.2,
-        "date": "2026-11-30",
+        "close": 62.54,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 57.400001525878906,
-        "changePct": 3.1358870892172597,
+        "previousClose": 59.20000076293945,
+        "changePct": 5.641892076931865,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/INTC/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 16513000000,
-        "quarterEPS": 0.6,
+        "quarterEPS": null,
         "revenueYoY": 0.20947777045338012,
         "operatingMargin": 0.1559983043662569,
         "marginChangePP": 9.315497323024283,
         "operatingCashFlow": 5082000000,
         "capex": 4024000000,
         "fcfProxy": 1058000000,
-        "ttmEPS": -2.35,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 59892000000,
         "ttmOperatingMargin": 0.10061443932411675,
         "shares": 5310000000,
@@ -1033,7 +1030,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/INTC/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -1043,7 +1040,6 @@
         "reasons": [
           "모형 검토 이후 분기 실적: 재검토 표시 유지",
           "매출 20% 이상 성장: 성장 가설 지지 신호",
-          "TTM 적자·무이익: 실적 PER 산정 불가",
           "SEC 조회 불가: 공시 최신성 미확인"
         ]
       },
@@ -1053,32 +1049,32 @@
       }
     },
     "CRM": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 193.56,
-        "date": "2026-11-30",
+        "close": 194.49,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 198.2100067138672,
-        "changePct": -2.3460012097099248,
+        "previousClose": 193.55999755859375,
+        "changePct": 0.4804752770720455,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CRM/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-07-31",
         "revenue": 11345000000,
-        "quarterEPS": 4.29,
+        "quarterEPS": null,
         "revenueYoY": 0.1083431027745212,
         "operatingMargin": 0.21375055090348172,
         "marginChangePP": -1.4463595247358463,
         "operatingCashFlow": 1269000000,
         "capex": 171000000,
         "fcfProxy": 1098000000,
-        "ttmEPS": 10.92,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 43938000000,
         "ttmOperatingMargin": 0.21518958532477583,
         "shares": 823000000,
@@ -1086,7 +1082,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/CRM/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -1104,32 +1100,32 @@
       }
     },
     "CRWD": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 235.24,
-        "date": "2026-11-30",
+        "close": 232.97,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 217.1999969482422,
-        "changePct": 8.305713074766174,
+        "previousClose": 235.24000549316406,
+        "changePct": -0.9649737372272371,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CRWD/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-07-31",
         "revenue": 1470897000,
-        "quarterEPS": 0.01,
+        "quarterEPS": null,
         "revenueYoY": 0.2583040193267132,
         "operatingMargin": -0.022593016370282895,
         "marginChangePP": 6.762197962613099,
         "operatingCashFlow": 530268000,
         "capex": 153932000,
         "fcfProxy": 376336000,
-        "ttmEPS": 0.0375,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 5396145000,
         "ttmOperatingMargin": -0.02214340052018617,
         "shares": 1023845000,
@@ -1137,7 +1133,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/CRWD/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -1156,32 +1152,32 @@
       }
     },
     "CDNS": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 306.92,
-        "date": "2026-11-30",
+        "close": 312.13,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 303.9100036621094,
-        "changePct": 0.9904279982081654,
+        "previousClose": 306.9200134277344,
+        "changePct": 1.6975078936339427,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CDNS/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 1633311000,
-        "quarterEPS": 1.05,
+        "quarterEPS": null,
         "revenueYoY": 0.21994670004884842,
         "operatingMargin": 0.2882745539581868,
         "marginChangePP": -4.991871513038104,
         "operatingCashFlow": 423725000,
         "capex": 61806000,
         "fcfProxy": 361919000,
-        "ttmEPS": 5.03,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 6132096000,
         "ttmOperatingMargin": 0.29636946323084307,
         "shares": 274379000,
@@ -1189,7 +1185,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/CDNS/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -1208,20 +1204,20 @@
       }
     },
     "TSM": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 365.37,
-        "date": "2026-11-30",
+        "close": 378.32,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 353.3399963378906,
-        "changePct": 3.4046524322123073,
+        "previousClose": 365.3699951171875,
+        "changePct": 3.5443556887799987,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/TSM/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
@@ -1249,32 +1245,32 @@
       }
     },
     "GEV": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 776.26,
-        "date": "2026-11-30",
+        "close": 802.72,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 735.3099975585938,
-        "changePct": 5.569081386489394,
+        "previousClose": 776.260009765625,
+        "changePct": 3.408646665372994,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/GEV/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 12642000000,
-        "quarterEPS": 4.81,
+        "quarterEPS": null,
         "revenueYoY": 0.26813120674089674,
         "operatingMargin": 0.11026736275905712,
         "marginChangePP": 7.345323897532754,
         "operatingCashFlow": 6057000000,
         "capex": 647000000,
         "fcfProxy": 5410000000,
-        "ttmEPS": 38.09,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 44040000000,
         "ttmOperatingMargin": 0.06425976385104451,
         "shares": 264677066,
@@ -1282,7 +1278,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/GEV/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -1300,32 +1296,32 @@
       }
     },
     "PWR": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 596.25,
-        "date": "2026-11-30",
+        "close": 652.43,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 580.5999755859375,
-        "changePct": 2.6954917451156524,
+        "previousClose": 596.25,
+        "changePct": 9.422220993841712,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/PWR/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 12014877000,
-        "quarterEPS": 4.55,
+        "quarterEPS": null,
         "revenueYoY": 0.574398459628944,
         "operatingMargin": 0.086256646655642,
         "marginChangePP": 1.9389693663481187,
         "operatingCashFlow": 1453741000,
         "capex": 267957000,
         "fcfProxy": 1185784000,
-        "ttmEPS": 11.05,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 37288609000,
         "ttmOperatingMargin": 0.06813217409102067,
         "shares": 150632207,
@@ -1333,7 +1329,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/PWR/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
@@ -1352,32 +1348,32 @@
       }
     },
     "ORCL": {
-      "checkedAt": "2026-12-01T10:29:26.400Z",
+      "checkedAt": "2026-12-02T17:18:38.036Z",
       "errors": [],
       "quote": {
-        "close": 110.44,
-        "date": "2026-11-30",
+        "close": 109.23,
+        "date": "2026-12-01",
         "currency": "USD",
-        "previousClose": 107.12999725341797,
-        "changePct": 3.0897090197420596,
+        "previousClose": 110.44000244140625,
+        "changePct": -1.0956166766789233,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ORCL/history/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z",
+        "fetchedAt": "2026-12-02T17:18:38.036Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-08-31",
         "revenue": 19345000000,
-        "quarterEPS": 1.56,
+        "quarterEPS": null,
         "revenueYoY": 0.2960605654562509,
         "operatingMargin": 0.35264926337554925,
         "marginChangePP": 3.8298466109034424,
         "operatingCashFlow": 23103000000,
         "capex": 28499000000,
         "fcfProxy": -5396000000,
-        "ttmEPS": 6.38,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "ttmRevenue": 71777000000,
         "ttmOperatingMargin": 0.34233807487078033,
         "shares": 3024000000,
@@ -1385,7 +1381,7 @@
         "currency": "USD",
         "status": "ok",
         "sourceUrl": "https://finance.yahoo.com/quote/ORCL/financials/",
-        "fetchedAt": "2026-12-01T10:29:26.400Z"
+        "fetchedAt": "2026-12-02T17:18:38.036Z"
       },
       "impact": {
         "review": true,
