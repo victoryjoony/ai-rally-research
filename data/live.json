@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-09T06:31:54.163Z",
+  "checkedAt": "2026-12-10T10:14:35.327Z",
   "scheduleKST": "매일 오전 7:00 (GitHub 실행 지연 가능)",
   "source": "Yahoo Finance 공개 API · 비공식, 서비스 보장 없음",
   "stocks": {
     "NVDA": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 129.86,
-        "date": "2026-12-08",
+        "close": 132.82,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 130.8699951171875,
-        "changePct": -0.7717540647354193,
+        "previousClose": 129.86000061035156,
+        "changePct": 2.2793829508354735,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -58,20 +58,20 @@
       }
     },
     "AVGO": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 312.04,
-        "date": "2026-12-08",
+        "close": 316.37,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 310.2200012207031,
-        "changePct": 0.5866827790139473,
+        "previousClose": 312.0400085449219,
+        "changePct": 1.3876382687133093,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/AVGO/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -111,20 +111,20 @@
       }
     },
     "META": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 660.62,
-        "date": "2026-12-08",
+        "close": 651.17,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 650.5999755859375,
-        "changePct": 1.540119875077739,
+        "previousClose": 660.6199951171875,
+        "changePct": -1.4304762612210808,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/META/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -166,20 +166,20 @@
       }
     },
     "AMZN": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 259.43,
-        "date": "2026-12-08",
+        "close": 257.55,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 255.25999450683594,
-        "changePct": 1.6336277750854666,
+        "previousClose": 259.42999267578125,
+        "changePct": -0.7246675156646232,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/AMZN/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -220,20 +220,20 @@
       }
     },
     "COHR": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 230.5,
-        "date": "2026-12-08",
+        "close": 240.76,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 238.9499969482422,
-        "changePct": -3.5363034342588806,
+        "previousClose": 230.5,
+        "changePct": 4.451190675416883,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/COHR/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -275,20 +275,20 @@
       }
     },
     "VRT": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 178.85,
-        "date": "2026-12-08",
+        "close": 185.03,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 174.77000427246094,
-        "changePct": 2.334497757804077,
+        "previousClose": 178.85000610351562,
+        "changePct": 3.4554053479899594,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/VRT/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -329,20 +329,20 @@
       }
     },
     "GOOGL": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 284.55,
-        "date": "2026-12-08",
+        "close": 282.54,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 287.75,
-        "changePct": -1.1120806974913133,
+        "previousClose": 284.54998779296875,
+        "changePct": -0.7063712297570968,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -384,20 +384,20 @@
       }
     },
     "MSFT": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 476.88,
-        "date": "2026-12-08",
+        "close": 457.89,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 458.57000732421875,
-        "changePct": 3.992846733573696,
+        "previousClose": 476.8800048828125,
+        "changePct": -3.9821317815666335,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/MSFT/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -437,20 +437,20 @@
       }
     },
     "LRCX": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 188.97,
-        "date": "2026-12-08",
+        "close": 191.72,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 190.4199981689453,
-        "changePct": -0.7614730396939273,
+        "previousClose": 188.97000122070312,
+        "changePct": 1.4552574388715822,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/LRCX/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -490,20 +490,20 @@
       }
     },
     "ETN": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 329.02,
-        "date": "2026-12-08",
+        "close": 336.56,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 328.2099914550781,
-        "changePct": 0.2467924742335592,
+        "previousClose": 329.0199890136719,
+        "changePct": 2.291656676399856,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ETN/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -544,20 +544,20 @@
       }
     },
     "MU": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 665.15,
-        "date": "2026-12-08",
+        "close": 739.08,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 678.1199951171875,
-        "changePct": -1.9126365239950815,
+        "previousClose": 665.1500244140625,
+        "changePct": 11.114784629363417,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/MU/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -597,20 +597,20 @@
       }
     },
     "LITE": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 557.22,
-        "date": "2026-12-08",
+        "close": 582.62,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 552.2899780273438,
-        "changePct": 0.8926456883012968,
+        "previousClose": 557.219970703125,
+        "changePct": 4.558347824829689,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/LITE/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -652,20 +652,20 @@
       }
     },
     "SYM": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 36.55,
-        "date": "2026-12-08",
+        "close": 35.59,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 36.95000076293945,
-        "changePct": -1.082548085574342,
+        "previousClose": 36.54999923706055,
+        "changePct": -2.6265365376512695,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/SYM/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -707,20 +707,20 @@
       }
     },
     "TER": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 221.44,
-        "date": "2026-12-08",
+        "close": 228.66,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 221.80999755859375,
-        "changePct": -0.16680723198230218,
+        "previousClose": 221.44000244140625,
+        "changePct": 3.2604773939223453,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/TER/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -761,20 +761,20 @@
       }
     },
     "TSLA": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 364.7,
-        "date": "2026-12-08",
+        "close": 349.02,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 368.1199951171875,
-        "changePct": -0.9290402465281788,
+        "previousClose": 364.70001220703125,
+        "changePct": -4.299430399925019,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/TSLA/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -815,20 +815,20 @@
       }
     },
     "DLR": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 166.61,
-        "date": "2026-12-08",
+        "close": 170.56,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 166.39999389648438,
-        "changePct": 0.12620596248207328,
+        "previousClose": 166.61000061035156,
+        "changePct": 2.370804233702617,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/DLR/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -870,20 +870,20 @@
       }
     },
     "EQIX": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 993.56,
-        "date": "2026-12-08",
+        "close": 1015.58,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 1007.8499755859375,
-        "changePct": -1.417867576871834,
+        "previousClose": 993.5599975585938,
+        "changePct": 2.216274768042026,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/EQIX/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -925,20 +925,20 @@
       }
     },
     "CRWV": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 44.87,
-        "date": "2026-12-08",
+        "close": 46.94,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 45.22999954223633,
-        "changePct": -0.7959332610989467,
+        "previousClose": 44.869998931884766,
+        "changePct": 4.613326819923924,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CRWV/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -981,20 +981,20 @@
       }
     },
     "FLNC": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 5.14,
-        "date": "2026-12-08",
+        "close": 5.475,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 5.079999923706055,
-        "changePct": 1.181101253556105,
+        "previousClose": 5.139999866485596,
+        "changePct": 6.517510639081481,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/FLNC/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -1038,20 +1038,20 @@
       }
     },
     "INTC": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 55.35,
-        "date": "2026-12-08",
+        "close": 57.55,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 55.63999938964844,
-        "changePct": -0.5212094153640434,
+        "previousClose": 55.349998474121094,
+        "changePct": 3.9747079016958953,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/INTC/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -1093,20 +1093,20 @@
       }
     },
     "CRM": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 183.38,
-        "date": "2026-12-08",
+        "close": 174.77,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 180.2100067138672,
-        "changePct": 1.7590577941537733,
+        "previousClose": 183.3800048828125,
+        "changePct": -4.695168710380237,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CRM/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -1146,20 +1146,20 @@
       }
     },
     "CRWD": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 257.23,
-        "date": "2026-12-08",
+        "close": 246.37,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 245.47000122070312,
-        "changePct": 4.790813422065177,
+        "previousClose": 257.2300109863281,
+        "changePct": -4.221908566383348,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CRWD/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -1200,20 +1200,20 @@
       }
     },
     "CDNS": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 307,
-        "date": "2026-12-08",
+        "close": 311.87,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 290.1400146484375,
-        "changePct": 5.810982456863711,
+        "previousClose": 307,
+        "changePct": 1.5863176277483682,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CDNS/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -1254,20 +1254,20 @@
       }
     },
     "TSM": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 337.64,
-        "date": "2026-12-08",
+        "close": 341.43,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 340.79998779296875,
-        "changePct": -0.9272222000344943,
+        "previousClose": 337.6400146484375,
+        "changePct": 1.1224907780228666,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/TSM/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -1295,20 +1295,20 @@
       }
     },
     "GEV": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 739.55,
-        "date": "2026-12-08",
+        "close": 741.49,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 731.4199829101562,
-        "changePct": 1.1115371568691579,
+        "previousClose": 739.5499877929688,
+        "changePct": 0.2623220165543838,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/GEV/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -1348,20 +1348,20 @@
       }
     },
     "PWR": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 621.05,
-        "date": "2026-12-08",
+        "close": 640.31,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 622.6900024414062,
-        "changePct": -0.2633757796026037,
+        "previousClose": 621.0499877929688,
+        "changePct": 3.101201214747551,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/PWR/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
@@ -1402,20 +1402,20 @@
       }
     },
     "ORCL": {
-      "checkedAt": "2026-12-09T06:31:54.163Z",
+      "checkedAt": "2026-12-10T10:14:35.327Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
       "quote": {
-        "close": 97.18,
-        "date": "2026-12-08",
+        "close": 99.35,
+        "date": "2026-12-09",
         "currency": "USD",
-        "previousClose": 94.80000305175781,
-        "changePct": 2.5105455451500003,
+        "previousClose": 97.18000030517578,
+        "changePct": 2.2329678556604504,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ORCL/history/",
-        "fetchedAt": "2026-12-09T06:31:54.163Z",
+        "fetchedAt": "2026-12-10T10:14:35.327Z",
         "status": "ok"
       },
       "financials": {
