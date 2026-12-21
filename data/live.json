@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T00:35:25.385Z",
+  "checkedAt": "2026-12-21T00:59:05.399Z",
   "scheduleKST": "매일 오전 7:00 (GitHub 실행 지연 가능)",
   "source": "Yahoo Finance 공개 API · 비공식, 서비스 보장 없음",
   "stocks": {
     "NVDA": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -18,7 +18,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -58,7 +58,7 @@
       }
     },
     "AVGO": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -71,7 +71,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/AVGO/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -111,7 +111,7 @@
       }
     },
     "META": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -124,7 +124,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/META/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -166,7 +166,7 @@
       }
     },
     "AMZN": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -179,7 +179,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/AMZN/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -220,7 +220,7 @@
       }
     },
     "COHR": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -233,7 +233,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/COHR/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -275,7 +275,7 @@
       }
     },
     "VRT": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -288,7 +288,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/VRT/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -329,7 +329,7 @@
       }
     },
     "GOOGL": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -342,7 +342,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -384,7 +384,7 @@
       }
     },
     "MSFT": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -397,7 +397,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/MSFT/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -437,7 +437,7 @@
       }
     },
     "LRCX": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -450,7 +450,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/LRCX/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -490,7 +490,7 @@
       }
     },
     "ETN": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -503,7 +503,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ETN/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -544,7 +544,7 @@
       }
     },
     "MU": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -557,7 +557,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/MU/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -597,7 +597,7 @@
       }
     },
     "LITE": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -610,7 +610,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/LITE/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -652,7 +652,7 @@
       }
     },
     "SYM": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -665,7 +665,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/SYM/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -707,7 +707,7 @@
       }
     },
     "TER": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -720,7 +720,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/TER/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -761,7 +761,7 @@
       }
     },
     "TSLA": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -774,7 +774,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/TSLA/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -815,7 +815,7 @@
       }
     },
     "DLR": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -828,7 +828,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/DLR/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -870,7 +870,7 @@
       }
     },
     "EQIX": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -883,7 +883,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/EQIX/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -925,7 +925,7 @@
       }
     },
     "CRWV": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -938,7 +938,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CRWV/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -981,7 +981,7 @@
       }
     },
     "FLNC": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -994,7 +994,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/FLNC/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -1038,7 +1038,7 @@
       }
     },
     "INTC": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -1051,7 +1051,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/INTC/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -1093,7 +1093,7 @@
       }
     },
     "CRM": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -1106,7 +1106,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CRM/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -1146,7 +1146,7 @@
       }
     },
     "CRWD": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -1159,7 +1159,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CRWD/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -1200,7 +1200,7 @@
       }
     },
     "CDNS": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -1213,7 +1213,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/CDNS/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -1254,7 +1254,7 @@
       }
     },
     "TSM": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -1267,7 +1267,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/TSM/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -1295,7 +1295,7 @@
       }
     },
     "GEV": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -1308,7 +1308,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/GEV/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -1348,7 +1348,7 @@
       }
     },
     "PWR": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -1361,7 +1361,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/PWR/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
@@ -1402,7 +1402,7 @@
       }
     },
     "ORCL": {
-      "checkedAt": "2026-12-20T00:35:25.385Z",
+      "checkedAt": "2026-12-21T00:59:05.399Z",
       "errors": [
         "실적: 최근 분기 매출 없음"
       ],
@@ -1415,7 +1415,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ORCL/history/",
-        "fetchedAt": "2026-12-20T00:35:25.385Z",
+        "fetchedAt": "2026-12-21T00:59:05.399Z",
         "status": "ok"
       },
       "financials": {
